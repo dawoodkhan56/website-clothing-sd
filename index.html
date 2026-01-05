@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dawood Khan Sain - Fashion Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">Dawood Khan Sain</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#ladies">Ladies</a></li>
+                <li><a href="#gents">Gents</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section ">
+            <h1>Elegance Redefined</h1>
+            <p>Discover the latest trends in fashion for Ladies and Gents.</p>
+            <button class="cta-button" onclick="document.getElementById('ladies').scrollIntoView({ behavior: 'smooth' });">Explore Collections</button>
+        </section>
+
+        <section id="ladies" class="clothing-section ladies-section">
+            <h2>Ladies Collection</h2>
+            <div class="collection-grid">
+                <div class="item">
+                    <img src="images/girl 1.jpeg" alt="Elegant Dress">
+                    <div class="item-content">
+                        <h3>Elegant Dress</h3>
+                        <p>Sophisticated designs for every occasion.</p>
+                        <p class="price">$120.00</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="images/images%202.jpeg" alt="Casual Wear">
+                    <div class="item-content">
+                        <h3>Casual Wear</h3>
+                        <p>Comfort and style combined.</p>
+                        <p class="price">$85.50</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="images/image 3.jpg" alt="Accessories">
+                    <div class="item-content">
+                        <h3>Accessories</h3>
+                        <p>Complete your look with our exclusive accessories.</p>
+                        <p class="price">$45.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gents" class="clothing-section gents-section">
+            <h2>Gents Collection</h2>
+            <div class="collection-grid">
+                <div class="item">
+                    <img src="images/gents 1.jpg" alt="Formal Suits">
+                    <div class="item-content">
+                        <h3>Formal Suits</h3>
+                        <p>Sharp and stylish for the modern man.</p>
+                        <p class="price">$299.99</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="images/gents 2.jpg" alt="Casual Shirts">
+                    <div class="item-content">
+                        <h3>Casual Shirts</h3>
+                        <p>Relaxed fit with a touch of class.</p>
+                        <p class="price">$75.00</p>
+                    </div>
+                </div>
+                <div class="item">
+                    <img src="images/gents 3.jpg" alt="Footwear">
+                    <div class="item-content">
+                        <h3>Footwear</h3>
+                        <p>Step out in style with our premium footwear.</p>
+                        <p class="price">$150.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="main-footer">
+        <p>&copy; 2025 Dawood Khan Sain. All rights reserved.</p>
+        <div class="social-links">
+            <a href="https://www.youtube.com/@DAWOODKHANSD">Youtube</a>
+            <a href="https://www.youtube.com/@DragonSoulVlogs">Youtube</a>
+            <a href="https://www.linkedin.com/in/dawood-khan-b425592a6/">Linkedin</a>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
